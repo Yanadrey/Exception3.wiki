@@ -14,9 +14,6 @@ public class CreateFile {
             }
         }
     }
- 14 changes: 14 additions & 0 deletions14  
-[final03/FinalMain.java](https://github.com/EugeniaSkalnaya/GB_Exception_Course/commit/53a9374da26f3b9c647913427b2ed2f3f039b860#diff-62c99237047f7ee839998822cf9cf4da8e53c5fdb8909f1a37bb412254876264)
-@@ -0,0 +1,14 @@
 package errorcourse.homework.final03;
 
 import java.util.Scanner;
@@ -31,9 +28,7 @@ public class FinalMain {
 
     }
 }
- 7 changes: 7 additions & 0 deletions7  
-[final03/GenderException.java](https://github.com/EugeniaSkalnaya/GB_Exception_Course/commit/53a9374da26f3b9c647913427b2ed2f3f039b860#diff-10f2deacd07f1b183286ac261b294c54477022d81139f648ef53e1a8574cf82e)
-@@ -0,0 +1,7 @@
+
 package errorcourse.homework.final03;
 
     public class GenderException extends Exception {
@@ -41,9 +36,7 @@ package errorcourse.homework.final03;
             super("Введены некорректные данные для значения 'пол'");
         }
     }
- 67 changes: 67 additions & 0 deletions67  
-[final03/PersonData.java](https://github.com/EugeniaSkalnaya/GB_Exception_Course/commit/53a9374da26f3b9c647913427b2ed2f3f039b860#diff-75a88e2803f6d330edf6e68d6598d669c85b09f8ac17d2e018babc1b09b4c954)
-@@ -0,0 +1,67 @@
+
 package errorcourse.homework.final03;
 
 
